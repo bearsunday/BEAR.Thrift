@@ -1,13 +1,16 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    thrift (0.19.0)
+    logger (1.7.0)
+    thrift (0.24.0)
+      logger
 
 PLATFORMS
   arm64-darwin-22
+  x86_64-linux
 
 DEPENDENCIES
-  thrift (~> 0.19.0)
+  thrift (~> 0.24.0)
 
 BUNDLED WITH
    2.4.22
